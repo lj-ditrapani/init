@@ -30,7 +30,6 @@ Steps
 - Manually add passwords
     - git clone url .password-store
 - Log into firefox sync in firefox
-    - config ABP
 - make sure password is encrypted using yescrypt with 11 rounds
     ```
     sudo vim /etc/pam.d/common-password
