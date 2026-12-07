@@ -14,7 +14,6 @@ sudo apt-get -y install \
     i3 \
     wl-clipboard \
     xsel \
-    pinentry-gtk2 \
     wofi \
     grimshot \
     kitty-terminfo \
@@ -96,4 +95,3 @@ sudo apt-get -y install \
     gtypist \
     inkscape \
     libreoffice-calc \
-    dotnet-sdk-10.0 \

@@ -60,11 +60,9 @@ brew install \
   bat \
   fnm \
   uv \
-  opam \
   rustup \
   zig \
   swiftly \
-  dart-sdk \
   typst \
   rust-analyzer \
   harper
@@ -73,21 +71,12 @@ fnm env --use-on-cd --shell fish | source
 fnm install --lts
 npm install -g typescript-language-server
 
-// interactive
+# interactive
 rustup-init
 rustup default stable
 
 uv tool install ruff@latest ty@latest
 # uv tool install "python-lsp-server[all]"
-
-sh <(curl --proto '=https' --tlsv1.2 -L https://nixos.org/nix/install) --daemon
-# for fish:
-# sh (curl -L https://nixos.org/nix/install | psub) --daemon
-
-# don't run as root
-opam init -y
-eval $(opam env --switch=default)
-opam install ocaml-lsp-server odoc ocamlformat utop merlin
 
 curl -s "https://get.sdkman.io" | bash
 source "$HOME/.sdkman/bin/sdkman-init.sh"
@@ -97,17 +86,12 @@ sdk install sbt
 sdk install scala
 sdk install kotlin
 
-curl -L "https://code.visualstudio.com/sha/download?build=stable&os=linux-deb-x64" >~/Downloads/vscode.deb
-sudo dpkg -i ~/Downloads/vscode.deb
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
 
 sudo update-alternatives --set pinentry /usr/bin/pinentry-gtk-2
 sudo update-alternatives --install /usr/bin/editor editor /home/linuxbrew/.linuxbrew/bin/nvim 60
 sudo update-alternatives --set editor /home/linuxbrew/.linuxbrew/bin/nvim
-
-sudo snap install intellij-idea-community --classic
-sudo snap install ghostty --classic
 
 curl -fsS https://dl.brave.com/install.sh | sh
 curl https://cursor.com/install -fsS | bash
